@@ -1,0 +1,9 @@
+{
+  "skill": "grok-automation-recommender",
+  "test_cases": [
+    {"input": "Grokの自動化を推奨して", "should_trigger": true},
+    {"input": "Claude Automation RecommenderみたいなSkillを作って", "should_trigger": true},
+    {"input": "今日の天気は？", "should_trigger": false},
+    {"input": "コードを書いて", "should_trigger": false}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill": "grok-automation-recommender",
+  "test_cases": [
+    {
+      "name": "recommend_for_new_project",
+      "input": "このプロジェクトのGrok自動化を推奨して",
+      "assertions": ["Custom Skills, Bots, Automations, Connectorsのいずれかを推奨する", "既存資産を確認する旨を含む"]
+    },
+    {
+      "name": "specific_category",
+      "input": "Skillの推奨だけ出して",
+      "assertions": ["Skillカテゴリにフォーカスする", "1-2個に絞る"]
+    },
+    {
+      "name": "existing_setup",
+      "input": "今のセットアップを分析して自動化を提案",
+      "assertions": ["既存SkillsやBotsに言及する"]
+    }
+  ]
+}
