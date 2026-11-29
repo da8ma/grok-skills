@@ -1,0 +1,15 @@
+{
+  "skill": "ai-outage-watch",
+  "test_cases": [
+    {
+      "name": "chatgpt_down_check",
+      "input": "ChatGPT落ちてる？",
+      "assertions": ["公式ステータスを確認する", "X報告を確認する", "未確認の場合は明記する"]
+    },
+    {
+      "name": "multiple_services",
+      "input": "今AIサービスで障害ある？",
+      "assertions": ["複数サービスを確認する", "ラベルを付ける"]
+    }
+  ]
+}

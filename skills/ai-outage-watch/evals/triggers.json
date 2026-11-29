@@ -1,0 +1,8 @@
+{
+  "skill": "ai-outage-watch",
+  "test_cases": [
+    {"input": "ChatGPT落ちてる？", "should_trigger": true},
+    {"input": "Claude障害？", "should_trigger": true},
+    {"input": "今日の天気は？", "should_trigger": false}
+  ]
+}

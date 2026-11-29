@@ -1,0 +1,10 @@
+{
+  "skill": "x-engineer-trends",
+  "test_cases": [
+    {
+      "name": "engineer_trends",
+      "input": "エンジニア向けXトレンド",
+      "assertions": ["技術投稿を収集する", "要約する"]
+    }
+  ]
+}

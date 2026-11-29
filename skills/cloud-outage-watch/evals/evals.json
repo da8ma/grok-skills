@@ -1,0 +1,10 @@
+{
+  "skill": "cloud-outage-watch",
+  "test_cases": [
+    {
+      "name": "aws_tokyo",
+      "input": "AWS東京リージョン落ちてる？",
+      "assertions": ["日本リージョンを優先する", "公式ステータスを確認する"]
+    }
+  ]
+}

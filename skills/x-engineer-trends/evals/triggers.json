@@ -1,0 +1,8 @@
+{
+  "skill": "x-engineer-trends",
+  "test_cases": [
+    {"input": "テックTwitterトレンド", "should_trigger": true},
+    {"input": "エンジニア向けポスト", "should_trigger": true},
+    {"input": "今日の天気は？", "should_trigger": false}
+  ]
+}
