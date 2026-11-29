@@ -7,6 +7,9 @@ A personal repository for collecting custom Grok Skills.
 | Skill | Description |
 |-------|-------------|
 | [grok-automation-recommender](skills/grok-automation-recommender/) | Analyzes a codebase or current Grok setup and recommends Skills, Bots, Automations, and Connectors |
+| [ai-outage-watch](skills/ai-outage-watch/) | Collects official status and real-time X reports for AI services (ChatGPT, Claude, Gemini, Grok, etc.) |
+| [cloud-outage-watch](skills/cloud-outage-watch/) | Collects official status and real-time X reports for cloud/infrastructure (AWS, GCP, Azure, etc.), prioritizing Japan region |
+| [x-engineer-trends](skills/x-engineer-trends/) | Collects and summarizes engineering-related discussions on X (AI/LLM/infra/frontend) |
 
 ## Installation
 

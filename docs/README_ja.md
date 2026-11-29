@@ -7,6 +7,9 @@
 | Skill | 説明 |
 |-------|------|
 | [grok-automation-recommender](skills/grok-automation-recommender/) | コードベースや現在の Grok セットアップを分析し、Skill / Bot / Automation / Connector を推奨する |
+| [ai-outage-watch](skills/ai-outage-watch/) | ChatGPT、Claude、Gemini、GrokなどのAIサービスの公式ステータスとリアルタイムのX報告を収集する |
+| [cloud-outage-watch](skills/cloud-outage-watch/) | AWS、GCP、Azureなどのクラウド/インフラの公式ステータスとX報告を収集する（日本リージョン優先） |
+| [x-engineer-trends](skills/x-engineer-trends/) | X上でエンジニアが議論している投稿を収集・要約する（AI/LLM/infra/frontendなど） |
 
 ## インストール
 
