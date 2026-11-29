@@ -37,11 +37,12 @@ lifecycle: active
    - 言語/フレームワーク検出 (`package.json`, `pyproject.toml`, `go.mod` など)
    - テスト、CI、DB、外部APIの有無
    - 既存の `.grok/` や skill関連ファイル
+   - ディレクトリがなければスキップし、既存Grok資産とユーザーの記述に集中する
 
-2. **既存Grok資産の確認**:
-   - 現在のカスタムSkills一覧
-   - 既存Bots
-   - 接続済みコネクタ
+2. **既存Grok資産の確認**（必ず実施）:
+   - カスタムSkills: `ls ~/.grok/skills/` または server-skills の一覧を確認
+   - 既存Bots: `bot_search_agents` で関連する名前・説明を検索
+   - 接続済みコネクタ: `search_connected_tools` で現在利用可能なサービスを確認
    - ユーザーの典型的なワークフロー（メモリや会話履歴から）
 
 3. **シグナル抽出**:
@@ -55,7 +56,7 @@ lifecycle: active
 
 ### Phase 2: Generate Recommendations
 
-各カテゴリで上位1-2個を選定。
+各カテゴリで上位1-2個を選定。判断基準の詳細は `references/decision-framework.md` を参照。
 
 #### A. Custom Skills
 - 既存Skillでカバーできる場合はそれを明示
@@ -71,6 +72,7 @@ lifecycle: active
 
 #### D. Connectors
 - 現在未接続だが有用なもの、または既存コネクタの活用提案
+- 未接続の場合は「現在未接続」と明記する
 
 ### Phase 3: Output Report
 
@@ -103,6 +105,7 @@ lifecycle: active
 ### 🔌 Connectors
 #### [connector]
 **Why**: ...
+**接続状態**: 接続済み / 未接続
 
 ---
 もっと見たいカテゴリがあれば指定してください。実装の手伝いは別途お申し付けください。
@@ -110,9 +113,21 @@ lifecycle: active
 
 ## Decision Framework
 
+詳細は `references/decision-framework.md` を参照。
+
 - **Skillを推奨**: 明確な手順があり、繰り返し呼ばれるワークフロー。コンテキストに収まるもの。
 - **Botを推奨**: ユーザー不在時に動く、メモリを跨ぐ、複数ステップを所有するもの。
 - **Automationを推奨**: 純粋なスケジュール実行（ダイジェスト、チェック）。
 - **Connectorを推奨**: 外部データ/アクションが必要な場合。
 
 既存の良いSkill/Botがある場合は新規作成より「活用・拡張」を優先する。
+
+## Edge Cases
+
+| 状況 | 対応 |
+|------|------|
+| プロジェクトディレクトリがない | コード分析をスキップ。既存資産とユーザーの記述に集中 |
+| 既存Skills/Botsがほとんどない | それでも価値の高い1-2個を提案。セットアップが薄いことを明記 |
+| 特定カテゴリのみ要求 | そのカテゴリのみ出力（最大3-5個） |
+| コネクタが未接続 | 推奨しつつ「現在未接続」と明記。回避策は発明しない |
+| リクエストが曖昧 | 推奨前に1つだけ確認（例: 「コードベースと既存Grokセットアップのどちらを見ますか？」） |
